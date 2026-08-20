@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Modern Medical Palette (Teal & Indigo base) */
+  --primary: #0f766e;       /* Deep Teal */
+  --primary-light: #14b8a6; /* Teal Bright */
+  --primary-bg: #f0fdfa;    /* Teal light bg */
+  
+  --secondary: #4338ca;     /* Royal Indigo */
+  --secondary-light: #6366f1;
+  --secondary-bg: #e0e7ff;
+  
+  --success: #15803d;       /* Emerald */
+  --success-light: #22c55e;
+  --success-bg: #f0fdf4;
+  
+  --warning: #b45309;       /* Amber */
+  --warning-light: #f59e0b;
+  --warning-bg: #fef3c7;
+  
+  --danger: #be123c;        /* Rose */
+  --danger-light: #f43f5e;
+  --danger-bg: #fff1f2;
+  
+  --neutral-50: #f8fafc;
+  --neutral-100: #f1f5f9;
+  --neutral-200: #e2e8f0;
+  --neutral-300: #cbd5e1;
+  --neutral-400: #94a3b8;
+  --neutral-600: #475569;
+  --neutral-800: #1e293b;
+  --neutral-900: #0f172a;
+  
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.06), 0 8px 10px -6px rgba(0, 0, 0, 0.06);
+  
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 18px;
+  --border-radius-full: 9999px;
+
+  font-family: var(--font-sans);
+  color: var(--neutral-800);
+  background-color: #f3f6f9;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+* {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: radial-gradient(circle at 10% 20%, rgba(240, 253, 250, 0.5) 0%, rgba(243, 246, 249, 1) 90%);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
